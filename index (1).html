@@ -1,0 +1,1757 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Directory Tree</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            padding: 20px;
+        }
+        ul {
+            list-style-type: none;
+        }
+        li {
+            margin: 5px 0;
+            cursor: pointer;
+        }
+        li strong::before {
+            content: "📁 ";
+        }
+        li::marker {
+            content: "";
+        }
+        li > ul {
+            display: none;
+            margin-left: 20px;
+        }
+        li.open > ul {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <h1>Directory Tree</h1>
+    <div id="tree-container">
+        <ul>
+<li>Courses/ [2 dirs, 0 files]</li>
+<ul>
+<li>2nd Year Level II Autumn Semester(2024)/ [2 dirs, 5 files]</li>
+<ul>
+<li>30_Day_Qiskit_Learning_Planner.pdf</li>
+<li>Foundations_of_Quantum_Computing_and_Python.pdf</li>
+<li>Matplotlib_complete_course.pdf</li>
+<li>Numpy_Sympy_Pandas.pdf</li>
+<li>PYTHON.pdf</li>
+<li>KM23MS005 Notes and pdf/ [10 dirs, 1 files]</li>
+<ul>
+<li>Readme.pdf</li>
+<li>Books/ [7 dirs, 0 files]</li>
+<ul>
+<li>Geophysics & Hydrology/ [0 dirs, 2 files]</li>
+<ul>
+<li>Groundwater Hydrology (David Keith Todd, Larry W. Mays) (Z-Library).pdf</li>
+<li>The Solid Earth An Introduction to Global Geophysics (Fowler C.M.R.) (Z-Library).pdf</li>
+</ul></li>
+<li>Inorganic Chemistry/ [0 dirs, 1 files]</li>
+<ul>
+<li>Shriver  Atkins - Inorganic Chemistry 5th.pdf</li>
+</ul></li>
+<li>Mechanics II/ [0 dirs, 16 files]</li>
+<ul>
+<li>4-vector-slide.pdf</li>
+<li>a-p-french-special-relatiivity.pdf</li>
+<li>french-special-relativity-ch-7.pdf</li>
+<li>General Relativity and Gravitation Invited Papers and Discussion Reports of the 10th International Conference on General. (Bruno Bertotti (auth.), B. Bertotti etc.) (Z-Library).pdf</li>
+<li>livro-introducing-einsteins-relativity-dinverno.pdf</li>
+<li>Quantum Mechanics The Theoretical Minimum (Leonard Susskind, Art Friedman) (Z-Library).pdf</li>
+<li>Relativity and Common Sense A New Approach To Einstein (Hermann Bondi) (Z-Library).pdf</li>
+<li>relativity.pdf</li>
+<li>RelativityPrimer by ADG .pdf</li>
+<li>ResnickRelativity.pdf</li>
+<li>Six Ideas That Shaped Physics Unit R -- Thomas A Moore -- 3, 2017 -- McGraw Hill Education -- 8d0a5638bbb9e044111a8207112f246e -- Anna’s Archive.pdf</li>
+<li>SPACIAL THEORY OF RELITIVITY.pdf</li>
+<li>Special Relativity An Introduction with 200 Problems and Solutions (Michael Tsamparlis (auth.)) (Z-Library).pdf</li>
+<li>Special Relativity and Classical Field Theory (LEONARD. FRIEDMAN SUSSKIND) (Z-Library).pdf</li>
+<li>Theory Of Relativity -- Pathria, R_ K_ -- 2, 2021 -- Dover -- 0486428192 -- 613b200b05258bbc0b82067a8f777406 -- Anna’s Archive.pdf</li>
+<li>wolfgang-rindler-introduction-to-special-relativity.pdf</li>
+</ul></li>
+<li>Mineralogy/ [0 dirs, 5 files]</li>
+<ul>
+<li>Earth Materials (Kevin Hefferan, John OBrien) (Z-Library).pdf</li>
+<li>Introduction to Mineralogy ( etc.) (Z-Library).pdf</li>
+<li>Mineralogy (Dexter Perkins) (Z-Library).pdf</li>
+<li>Structural Geology (Fossen, Haakon) (Z-Library).pdf</li>
+<li>Structural Geology, Second Edition (Robert J. Twiss Eldridge M. Moores) (Z-Library).pdf</li>
+</ul></li>
+<li>Organic Chemistry/ [0 dirs, 4 files]</li>
+<ul>
+<li>A-Guidebook-of-Organic-Reaction-Mechanism-by-Peter-Sykes.pdf</li>
+<li>Guidebook to Mechanism in Organic Chemistry (6th Edition) (Peter Sykes (1986), scanned by Nicodem) (Z-Library).pdf</li>
+<li>Organic Chemistry (Clayden, Jonathan  Greeves, Nick  Warren etc.) (Z-Library).pdf</li>
+<li>Organic Chemistry Clayden Solutions Manual (Warren, Stuart G.) (Z-Library).pdf</li>
+</ul></li>
+<li>Quantum Chemistry/ [0 dirs, 6 files]</li>
+<ul>
+<li>Atkins’ Physical Chemistry (Peter Atkins, Julio de Paula, James Keeler) (Z-Library).pdf</li>
+<li>Introduction to Quantum Mechanics - D. Griffiths.pdf</li>
+<li>Molecular Quantum Mechanics (Peter W. Atkins, Ronald S. Friedman) (Z-Library).pdf</li>
+<li>Pages from Quantum-Mechanics -Bransden -1. Kısım.pdf</li>
+<li>Quantum Mechanics Concepts and Applications (Nouredine Zettili) (Z-Library).pdf</li>
+<li>Quantum Mechanics Theory and Applications (Ajoy Ghatak, S. Lokanathan) (Z-Library).pdf</li>
+</ul></li>
+<li>Wave Optics/ [0 dirs, 6 files]</li>
+<ul>
+<li>Electricity and Magnetism Berkeley Physics Course, Volume 2 (Edward M. Purcell) (Z-Library).pdf</li>
+<li>Introduction to Electrodynamics, Fourth Edition (David J. Griffiths) (Z-Library).pdf</li>
+<li>Optics (Eugene Hecht) (Z-Library).pdf</li>
+<li>The Feynman Lectures on Physics, Vol. I,II,III The New Millennium Edition (Richard P. Feynman) (Z-Library).pdf</li>
+<li>Vibrations and Waves (The M.I.T. Introductory Physics Series) (A.P. French) (Z-Library).pdf</li>
+<li>Waves, Berkeley Physics Course, Volume 3 (Frank S. Crawford Jr.) (Z-Library)-1.pdf</li>
+</ul></li>
+</ul></li>
+<li>Hydrology and Geophysics/ [1 dirs, 7 files]</li>
+<ul>
+<li>ES 2104_240828_173458.pdf</li>
+<li>ES 2104_240828_173458.sdocx</li>
+<li>Groundwater files-2024_240825_185147.pdf</li>
+<li>Groundwater files-2024_240825_185147.sdocx</li>
+<li>KM23MS005 ES2104 ASSIGNMENT.pdf</li>
+<li>Notes_241030_095527.pdf</li>
+<li>Notes_241030_095527.sdocx</li>
+<li>Rough notebook/ [0 dirs, 3 files]</li>
+<ul>
+<li>ES2104_241001_091232.pdf</li>
+<li>Notes_241208_012053.pdf</li>
+<li>Notes_241209_124627.pdf</li>
+</ul></li>
+</ul></li>
+<li>Inorganic Chemistry/ [0 dirs, 5 files]</li>
+<ul>
+<li>Inorganic Chemistry Book_241209_062155.pdf</li>
+<li>Inorganic chemistry Rough Copy_240927_142805.pdf</li>
+<li>Inorganic Chemistry(Acid & Base) Book by 23MS005_241201_005518.pdf</li>
+<li>Shriver  Atkins - Inorganic Chemistry 5th edition book .pdf</li>
+<li>Shriver  Atkins - Inorganic Chemistry 5th edition book.sdocx</li>
+</ul></li>
+<li>Mechanics II/ [0 dirs, 11 files]</li>
+<ul>
+<li>Mechanics Through Problem by ADG.pdf</li>
+<li>PH1202 Class Notes_241129_154137.pdf</li>
+<li>PH1202 Class Notes_241129_154137.sdocx</li>
+<li>Relativity after midsem.pdf</li>
+<li>RelativityPrimer by ADG _241201_102532.pdf</li>
+<li>RelativityPrimer by ADG _241201_102532.sdocx</li>
+<li>seven_240808_133722.pdf</li>
+<li>seven_240808_133722.sdocx</li>
+<li>SPACIAL THEORY OF RELATIVITY.pdf</li>
+<li>SPACIAL THEORY OF RELATIVITY_241003_183749.pdf</li>
+<li>SPACIAL THEORY OF RELATIVITY_241003_183749.sdocx</li>
+</ul></li>
+<li>New folder/ [0 dirs, 4 files]</li>
+<ul>
+<li>CH1205 Class Notes.pdf</li>
+<li>Kingshuk Mondal (23MS005).pdf</li>
+<li>physics lab for VIVA type Notes.pdf</li>
+<li>Quantum Chemistry upto Midsem.pdf</li>
+</ul></li>
+<li>Organic Chemistry/ [0 dirs, 6 files]</li>
+<ul>
+<li>CH1205 Class Notes_241202_155046.pdf</li>
+<li>CH1205 Class Notes_241202_155046.sdocx</li>
+<li>Organic Chemistry Practice Book_240925_092346.pdf</li>
+<li>Organic Chemistry Practice Book_240925_092346.sdocx</li>
+<li>Organic Rough Notebook For Endsem_241202_155046.pdf</li>
+<li>Organic Rough Notebook For Endsem_241202_155046.sdocx</li>
+</ul></li>
+<li>Quantum Chemistry/ [0 dirs, 4 files]</li>
+<ul>
+<li>after class test 2 (1).pdf</li>
+<li>Derivation_of_the_Quantum_Harmonic_Oscillator.pdf</li>
+<li>Quantum Chemistry Study Notes_241211_113501.PDF</li>
+<li>Quantum Chemistry _241114_110310.pdf</li>
+</ul></li>
+<li>Rock Mineral Deformation/ [0 dirs, 6 files]</li>
+<ul>
+<li>Kathakali Rock deformation Part_241203_123631.pdf</li>
+<li>Kathakali Rock deformation Part_241203_123631.sdocx</li>
+<li>Mineralogy by Tapobrata_241203_102031.pdf</li>
+<li>Mineralogy by Tapobrata_241203_102031.sdocx</li>
+<li>Petrology by Sukanta_241203_101953.pdf</li>
+<li>Petrology by Sukanta_241203_101953.sdocx</li>
+</ul></li>
+<li>Waves and optics/ [0 dirs, 4 files]</li>
+<ul>
+<li>PH2101 waves class notes.pdf</li>
+<li>PH2101 waves class notes.sdocx</li>
+<li>Waves Study Notes.pdf</li>
+<li>Waves Study Notes.sdocx</li>
+</ul></li>
+<li>Waves_Optics/ [1 dirs, 0 files]</li>
+<ul>
+<li>Waves_Optics/ [0 dirs, 19 files]</li>
+<ul>
+<li>Assignment01.pdf</li>
+<li>Assignment02.pdf</li>
+<li>EM-waves-v1.pdf</li>
+<li>Midsem-solutions.pdf</li>
+<li>Model_Soln_Worksheet 1 & 2.pdf</li>
+<li>Polarization-Interference-Diffraction.pdf</li>
+<li>QP_MidSem_20Sep2019.pdf</li>
+<li>Question_ClassTest 01.pdf</li>
+<li>Reflection-v1.pdf</li>
+<li>Traveling-waves-v1.pdf</li>
+<li>Waves (Berkeley Physics Course, Volume 3) ( PDFDrive ).pdf</li>
+<li>worksheet-1.pdf</li>
+<li>worksheet-2.pdf</li>
+<li>worksheet-3.pdf</li>
+<li>worksheet-4-solution.pdf</li>
+<li>worksheet-4.pdf</li>
+<li>worksheet-5.pdf</li>
+<li>worksheet-6.pdf</li>
+<li>Worksheet_3.pdf</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li>Welearn &  Gmail files/ [10 dirs, 0 files]</li>
+<ul>
+<li>CH2102(Quantum Chemistry)/ [6 dirs, 9 files]</li>
+<ul>
+<li>CH2102-QC-2024-syllabus.pdf</li>
+<li>Endsem solution.pdf</li>
+<li>Endsem-2024.pdf</li>
+<li>Full.pdf</li>
+<li>orthogonality.pdf</li>
+<li>Pase-group-Velocity.pdf</li>
+<li>Plank-Derivation-BlackbodyRadiation.pdf</li>
+<li>Planks_law_derivation_qsp_chapter10-plank.pdf</li>
+<li>the proof of Ehrenfest's theorem for any general operator.pdf</li>
+<li>Assignment Solution/ [0 dirs, 8 files]</li>
+<ul>
+<li>Assg-4-Solution 2.pdf</li>
+<li>Assig-4-Solution 1.pdf</li>
+<li>Assignment 1 solution.pdf</li>
+<li>Assignment 2 solution.pdf</li>
+<li>Assignment 3 solution.pdf</li>
+<li>Assignment_1_solution.pdf</li>
+<li>Assignment_4_solution_Quantum.pdf</li>
+<li>Quantum Chemistry Assignment 2 23MS005.pdf</li>
+</ul></li>
+<li>Assignments/ [0 dirs, 4 files]</li>
+<ul>
+<li>Assignment-1.pdf</li>
+<li>Assignment-2.pdf</li>
+<li>Assignment-3.pdf</li>
+<li>Assignment-4.pdf</li>
+</ul></li>
+<li>Books uploaded in Welearn/ [0 dirs, 3 files]</li>
+<ul>
+<li>(Fundamental Theories of Physics 137) Ajoy Ghatak, S. Lokanathan (auth.) - Quantum Mechanics_ Theory and Applications-Springer Netherlands (2004).pdf</li>
+<li>Atkins_Molecular_Quantum_Mechanics.pdf</li>
+<li>Levine-QM.pdf</li>
+</ul></li>
+<li>Classtest Question/ [0 dirs, 2 files]</li>
+<ul>
+<li>class-test-2-2024.pdf</li>
+<li>Class-Test1-2024.pdf</li>
+</ul></li>
+<li>Classtest solution/ [0 dirs, 1 files]</li>
+<ul>
+<li>Classtest 1 solution.pdf</li>
+</ul></li>
+<li>Notes by kingshuk mondal/ [0 dirs, 6 files]</li>
+<ul>
+<li>4.10__The_Schrödinger_Wave_Equation_for_the_Hydrogen_Atom.pdf</li>
+<li>7.06__The_Quantum_Harmonic_Oscillator.pdf</li>
+<li>Ehrenfest_theorem.pdf</li>
+<li>Particle_on_a_Ring.pdf</li>
+<li>Quantum Chemistry Study Notes.PDF</li>
+<li>Quantum Chemistry.pdf</li>
+</ul></li>
+</ul></li>
+<li>CH2103(Chemistry lab)/ [1 dirs, 11 files]</li>
+<ul>
+<li>Chemistry Lab Exam.opju</li>
+<li>Chemistry Lab Exam.pdf</li>
+<li>Chemistry Lab Manuals.pdf</li>
+<li>Chemistry Lab Notebook.pdf</li>
+<li>Chemistry_Lab_4.opju</li>
+<li>Chemistry_Lab_5.opju</li>
+<li>experiment 4.pdf</li>
+<li>Experiment 5 a.pdf</li>
+<li>Experiment 5 b job plot.pdf</li>
+<li>Experiment 5 b.pdf</li>
+<li>Inorg Synthesis lab -CH 2103-manual.pdf</li>
+<li>Chemistry Lab Experiments/ [0 dirs, 5 files]</li>
+<ul>
+<li>Experiment 1.pdf</li>
+<li>Experiment 2.pdf</li>
+<li>Experiment 3.pdf</li>
+<li>Experiment 4.pdf</li>
+<li>Experiment 5.pdf</li>
+</ul></li>
+</ul></li>
+<li>CH2104(Inorganic Chemistry)/ [0 dirs, 0 files]</li>
+<li>CH2105(Organic Chemistry)/ [3 dirs, 1 files]</li>
+<ul>
+<li>organic notes final.pdf</li>
+<li>Organic Chemistry(I don't know it was random)/ [0 dirs, 12 files]</li>
+<ul>
+<li>2024-SB problem set rotamers.pdf</li>
+<li>CH2105_Assigning priorities in stereochemical configurations in organic compounds.pdf</li>
+<li>E1__E2__and_E2CB_Reactions__Comprehensive_Analysis_with_Mechanisms__Tips__and_Tricks.pdf</li>
+<li>modified answers for set-1-1.pdf</li>
+<li>modified answers for set-2-1.pdf</li>
+<li>pradip question 1.pdf</li>
+<li>pradip question 2.pdf</li>
+<li>problem set 1 solutions-1.pdf</li>
+<li>Question Set-2_CH2105_Part B-1.pdf</li>
+<li>SN1___SN2.pdf</li>
+<li>Stereochem workout set 1.pdf</li>
+<li>Workedout-sn1-sn2.pdf</li>
+</ul></li>
+<li>PKT Part/ [0 dirs, 7 files]</li>
+<ul>
+<li>CH2105_Quiz_model answers.docx</li>
+<li>modified answers for set-1.pdf</li>
+<li>modified answers for set-2.pdf</li>
+<li>problem set 1 solutions.pdf</li>
+<li>Question Set-1_CH2105_Part B.docx</li>
+<li>Question Set-2_CH2105_Part B.docx</li>
+<li>Question Set-2_CH2105_Part B.pdf</li>
+</ul></li>
+<li>SB Part/ [0 dirs, 5 files]</li>
+<ul>
+<li>2024-SB problem set rotamers.pdf</li>
+<li>CH2105_ Problem Set 1 Solutions.pdf</li>
+<li>CH2105_Assigning priorities in stereochemical configurations in organic compounds.pdf</li>
+<li>Stereochem workout set 1.pdf</li>
+<li>Workedout-sn1-sn2.pdf</li>
+</ul></li>
+</ul></li>
+<li>ES2103(Minerals, rocks and deformation)/ [3 dirs, 0 files]</li>
+<ul>
+<li>Mineralogy/ [0 dirs, 11 files]</li>
+<ul>
+<li>Michel Ley chart.png</li>
+<li>Minerals - Virtual Microscope -ES2103.docx</li>
+<li>Question_Class-Test 2 mineralogy.pdf</li>
+<li>slide 1.pdf</li>
+<li>slide 2.pdf</li>
+<li>slide 3 complete.pdf</li>
+<li>slide 3.pdf</li>
+<li>slide 4.pdf</li>
+<li>slide 5.pdf</li>
+<li>slide 6.pdf</li>
+<li>Tutorial_1.docx</li>
+</ul></li>
+<li>Petrology/ [0 dirs, 8 files]</li>
+<ul>
+<li>Assignment 1.pdf</li>
+<li>slide 1.pdf</li>
+<li>slide 3.pdf</li>
+<li>slide 4.pdf</li>
+<li>slide 5.pdf</li>
+<li>slide 6.pdf</li>
+<li>slide 7.pdf</li>
+<li>sllide 2.pdf</li>
+</ul></li>
+<li>Rock Deformation/ [0 dirs, 7 files]</li>
+<ul>
+<li>rock_deformation notes.pdf</li>
+<li>slide 1 - 3.pdf</li>
+<li>slide 4.pdf</li>
+<li>slide 5.pdf</li>
+<li>slide 6.pdf</li>
+<li>slide 7.pdf</li>
+<li>Structural_geology.pdf</li>
+</ul></li>
+</ul></li>
+<li>ES2104(Geophysics and Hydrology)/ [3 dirs, 1 files]</li>
+<ul>
+<li>ES2104_Assignment-1.pdf</li>
+<li>Geophysics/ [1 dirs, 6 files]</li>
+<ul>
+<li>Geophy_Tutorial[1].pdf</li>
+<li>Lecture 1.pdf</li>
+<li>Lecture 2.pdf</li>
+<li>Lecture 3-5.pdf</li>
+<li>Lecture 6-9.pdf</li>
+<li>The Solid Earth An Introduction to Global Geophysics (Fowler C.M.R.) (Z-Library).pdf</li>
+<li>Books part/ [0 dirs, 3 files]</li>
+<ul>
+<li>CMRFowler_Ch1_CUP2005.pdf</li>
+<li>CMRFowler_Ch2_CUP2005.pdf</li>
+<li>CMRFowler_Ch3_CUP2005.pdf</li>
+</ul></li>
+</ul></li>
+<li>Hydrololgy/ [0 dirs, 3 files]</li>
+<ul>
+<li>Reading Material Arsenic files.pdf</li>
+<li>Reading Material Groundwater files-2024.pdf</li>
+<li>slide 1.pdf</li>
+</ul></li>
+<li>Seismology/ [2 dirs, 0 files]</li>
+<ul>
+<li>Heat flow-Theory-Problems-Reflection Seismology-20241223/ [0 dirs, 3 files]</li>
+<ul>
+<li>Heat-Flow-Problems.pdf</li>
+<li>Heat-Flow-Theory.pdf</li>
+<li>Reflection-Seismology.pdf</li>
+</ul></li>
+<li>Seismology-Ray Theory-20241223/ [0 dirs, 3 files]</li>
+<ul>
+<li>RayTheory2.pdf</li>
+<li>RayThory1.pdf</li>
+<li>Seismic-Phases.pdf</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li>ES2105(Earth Science Lab)/ [1 dirs, 6 files]</li>
+<ul>
+<li>ES2105-23082024.pdf</li>
+<li>ES2105-29082024.pptx</li>
+<li>Kingshuk Mondal (23MS005).pdf</li>
+<li>Petrology Lab 2.pdf</li>
+<li>Practical2-Theory.pdf</li>
+<li>Seismology Practical Theory - Data 1-20241128.zip</li>
+<li>Seismology Practical Theory - Data 1-20241128/ [0 dirs, 2 files]</li>
+<ul>
+<li>ES2015-Seismo-Pract1-EarthquakeData.pdf</li>
+<li>Moho-VpVs Calculation-Theory.pdf</li>
+</ul></li>
+</ul></li>
+<li>PH2101(Waves and Optics)/ [8 dirs, 6 files]</li>
+<ul>
+<li>Assignments of waves.pdf</li>
+<li>EM waves.pdf</li>
+<li>Grifith short notes.pdf</li>
+<li>PH2101 waves_241113_120013.pdf</li>
+<li>Waves and Optics - Assignment 7.pdf</li>
+<li>Waves_Assignment_7_Question_no_3.pdf</li>
+<li>Assignment solutions/ [0 dirs, 2 files]</li>
+<ul>
+<li>PH2101_Assignment_8_Solutions.pdf</li>
+<li>README_Solutions.txt</li>
+</ul></li>
+<li>Assignments/ [0 dirs, 8 files]</li>
+<ul>
+<li>assignment-1.pdf</li>
+<li>assignment-2.pdf</li>
+<li>assignment-3.pdf</li>
+<li>assignment-4.pdf</li>
+<li>assignment-5.pdf</li>
+<li>assignment-6.pdf</li>
+<li>assignment-7.pdf</li>
+<li>assignment-8.pdf</li>
+</ul></li>
+<li>BOOKS/ [0 dirs, 3 files]</li>
+<ul>
+<li>Classical Electrodynamics 3rd ed. - J.D. Jackson.pdf</li>
+<li>Introduction to Electrodynamics, Fourth Edition (David J. Griffiths) (Z-Library).pdf</li>
+<li>Vibrations and Waves (The M.I.T. Introductory Physics Series) (A.P. French) (Z-Library).pdf</li>
+</ul></li>
+<li>Classtest/ [0 dirs, 2 files]</li>
+<ul>
+<li>Classtest 2.pdf</li>
+<li>README_Solutions.txt</li>
+</ul></li>
+<li>EM WAVES/ [0 dirs, 5 files]</li>
+<ul>
+<li>EM-boundary-cond-normal-incidence.pdf</li>
+<li>EM-Fresnels-equations.pdf</li>
+<li>EM-Interference-Diffraction.pdf</li>
+<li>EM-Polarization.pdf</li>
+<li>EM-prelims.pdf</li>
+</ul></li>
+<li>Exam Paper/ [0 dirs, 4 files]</li>
+<ul>
+<li>endsem-solutiobs-v1.pdf</li>
+<li>endsem.pdf</li>
+<li>midsem.pdf</li>
+<li>PH2101-MidSem-solutions.pdf</li>
+</ul></li>
+<li>Gifs/ [0 dirs, 13 files]</li>
+<ul>
+<li>beaded-string-2-4.gif</li>
+<li>damped-oscillators.gif</li>
+<li>forced-damped-oscillators.gif</li>
+<li>forced-damped-timeseries.png</li>
+<li>reflection-1.gif</li>
+<li>resonance-curves.png</li>
+<li>rotating-vector.gif</li>
+<li>Travelling WAVE.gif</li>
+<li>wave-backward-2.gif</li>
+<li>wave-forward-2.gif</li>
+<li>wave-packet-1-move.gif</li>
+<li>wave-packet-construction-1.gif</li>
+<li>wave-superposition-3.gif</li>
+</ul></li>
+<li>New folder/ [0 dirs, 10 files]</li>
+<ul>
+<li>2023 PYQs Q4 to Q7.pdf</li>
+<li>2023_Waves_and_Optics_PYQ_5th_question.pdf</li>
+<li>2023_Waves_and_Optics_PYQ_6th_question.pdf</li>
+<li>2023_Waves___Optics_PYQ_4th_question.pdf</li>
+<li>PH2101_Assignment_8_Solutions.pdf</li>
+<li>README_Solutions.txt</li>
+<li>Waves_and_Optics_2022_PYQs_Q__no_7.pdf</li>
+<li>Waves_and_Optics_Assignment_3_Question_No_4.pdf</li>
+<li>Waves_and_Optics_Assignment_3_Question_No_5.pdf</li>
+<li>Wave_Optics_Assignment_No_2_Question_No__4.pdf</li>
+</ul></li>
+</ul></li>
+<li>PH2102(Mechanics ll)/ [0 dirs, 14 files]</li>
+<ul>
+<li>ADG all assignments.pdf</li>
+<li>Assignments Solution By KM23MS005.pdf</li>
+<li>Class 2 solution.pdf</li>
+<li>Class test 1 question.pdf</li>
+<li>ClassTest2_Questions.pdf</li>
+<li>Clastest_1_solution.pdf</li>
+<li>Index Notation.pdf</li>
+<li>Index_Notation_Contd.pdf</li>
+<li>Lagrangian.pdf</li>
+<li>Mechanics Through Problem by ADG.pdf</li>
+<li>plot.png.jpg</li>
+<li>Relativity after midsem notes.pdf</li>
+<li>Relativity after midsem.pdf</li>
+<li>Special Theory of Relativity (ADG)..pdf</li>
+</ul></li>
+<li>PH2103(Physics Lab)/ [3 dirs, 12 files]</li>
+<ul>
+<li>3. Ideally, the fit parameters  and  should be zero Did you get nonzero values for them Why.png</li>
+<li>ff.py</li>
+<li>fit_intensity_data.png</li>
+<li>fit_normalized_intensity.png</li>
+<li>graph.py</li>
+<li>Ideally, the fit parameters  and  should be zero Did you get nonzero values for them Why.py</li>
+<li>normalized_intensity.png</li>
+<li>Physics Lab.pdf</li>
+<li>UNTITLED 1.opju</li>
+<li>UNTITLED.opju</li>
+<li>with reterder.opju</li>
+<li>without reterder.opju</li>
+<li>LAB NOTEBOOK/ [0 dirs, 3 files]</li>
+<ul>
+<li>Bristi Ghosh Lab Manual Copy.pdf</li>
+<li>Graphs in lab manual (KM23MS005).pdf</li>
+<li>Physics Lab 2103 2nd year Autumn Semester Kingshuk Mondal.pdf</li>
+</ul></li>
+<li>Manual/ [0 dirs, 5 files]</li>
+<ul>
+<li>Diffraction - Single double slit.pdf</li>
+<li>Diffraction-Grating.pdf</li>
+<li>Malus law_new.pdf</li>
+<li>Michelson Interferometer.pdf</li>
+<li>Study of Newtons rings.pdf</li>
+</ul></li>
+<li>Viva/ [0 dirs, 8 files]</li>
+<ul>
+<li>Comprehensive_Analysis_of_Single_Slit_and_Double_Slit_Diffraction_Experiments.pdf</li>
+<li>Comprehensive_Guide_to_Michelson_Interferometer.pdf</li>
+<li>Diffraction_Grating_Viva_Questions_and_Answers copy.pdf</li>
+<li>Diffraction_Grating_Viva_Questions_and_Answers.pdf</li>
+<li>Malus__Law_Analysis_and_Viva_Questions.pdf</li>
+<li>Single_Slit_and_Double_Slit_Diffraction_Experiment__Complete_Viva_Questions_and_Solutions marked copy.pdf</li>
+<li>Single_Slit_and_Double_Slit_Diffraction_Experiment__Complete_Viva_Questions_and_Solutions.pdf</li>
+<li>Viva_Questions_and_Solutions__Study_of_Newton_s_Rings.pdf</li>
+</ul></li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li>2nd Year Level II Summer Semester(2025)/ [2 dirs, 0 files]</li>
+<ul>
+<li>KM23MS005 Notes & Study Materials/ [8 dirs, 0 files]</li>
+<ul>
+<li>Dynamics, mechanisms and timescales of Earth Processes(ES2203)/ [3 dirs, 0 files]</li>
+<ul>
+<li>Dr. Manoj Kumar Jaiswal/ [0 dirs, 8 files]</li>
+<ul>
+<li>2nd_year_Geomorph_lect_1_Introduction.pdf</li>
+<li>Geomorph_lect_aeolian_landforms.pdf</li>
+<li>Geomorph_lect_alluvial_fan_delta_terraces.pdf</li>
+<li>Geomorph_lect_drainage_pattern.pdf</li>
+<li>Geomorph_lect_fluvial_system.pdf</li>
+<li>Geomorph_lect_Glaciers_landforms.pdf</li>
+<li>Geomorph_lect_Shoreline_landforms.pdf</li>
+<li>Geomorph_lect_volcanic_landforms.pdf</li>
+</ul></li>
+<li>Dr. Sanjay Kumar Mandal/ [1 dirs, 16 files]</li>
+<ul>
+<li>DeepEarthquakes.mp4</li>
+<li>Descriptive_Questions_and_Detailed_Solutions__Mountain_Building_Processes.pdf</li>
+<li>Detailed_Overview_of_Mountain_Building_Processes.pdf</li>
+<li>Geodynamics SKM notes.pdf</li>
+<li>Geophysics pyq 2023.pdf</li>
+<li>Japan_regional.mp4</li>
+<li>Japan_regional.srt</li>
+<li>orogeny 1.pdf</li>
+<li>PeruChile.mp4</li>
+<li>PeruChile.srt</li>
+<li>Plate Tectonics Continental Drift and Mountain Building (Wolfgang Frisch, Martin Meschede etc.).pdf</li>
+<li>Question and Answer numerical of Geodynamics.pdf</li>
+<li>Syllabus for the Mid-Semester Exam.pdf</li>
+<li>TectonicDrivers.mp4</li>
+<li>TectonicDrivers.srt</li>
+<li>The Solid Earth An Introduction to Global Geophysics (Fowler C.M.R.).pdf</li>
+<li>Class Slides/ [0 dirs, 6 files]</li>
+<ul>
+<li>1Introtecto.pdf</li>
+<li>Lecture - Earth's Gravity.pdf</li>
+<li>Orogeny.pdf</li>
+<li>Subduction.pdf</li>
+<li>Week1_Lecture1.pdf</li>
+<li>Week2_Lecture1.pdf</li>
+</ul></li>
+</ul></li>
+<li>Dr.Tarun Kumar Dalai/ [1 dirs, 12 files]</li>
+<ul>
+<li>Chronology by TKD.pdf</li>
+<li>Chronology Notes By Abhirup.pdf</li>
+<li>Class-Slides of Chronology Merge.pdf</li>
+<li>Classtest_of_MKJ___TKD.pdf</li>
+<li>Isotope Geochemistry (William M. White) (Z-Library).pdf</li>
+<li>Isotopes - Principles and Applications (Gunter Faure, Teresa M. Mensing) (Z-Library).pdf</li>
+<li>Sample_Questions_with_Detailed_Solutions.pdf</li>
+<li>Sample_Questions_with_Solutions.pdf</li>
+<li>Tarun_Kumar_Dalai_Notes.pdf</li>
+<li>Tarun_Kumar_Dalai_Notes_edited.pdf</li>
+<li>Tarun_Kumar_Dalai_Slides_Notes.pdf</li>
+<li>Tarun_Kumar_Dalai_Slides_Notes_Edited.pdf</li>
+<li>Slides/ [0 dirs, 7 files]</li>
+<ul>
+<li>Hf-W and Mn-Cr system.pdf</li>
+<li>Isochron dating.pdf</li>
+<li>sample questions.pdf</li>
+<li>U-Pb and Pb-Pb dating.pdf</li>
+<li>U-series applications I.pdf</li>
+<li>U-series applications II.pdf</li>
+<li>U-series disequilbrium basics.pdf</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li>Earth Science Lab(ES2205)/ [6 dirs, 2 files]</li>
+<ul>
+<li>SKM_Lab_Copy.pdf</li>
+<li>WhatsApp Image 2025-04-23 at 18.22.20_5372c1e7.jpg</li>
+<li>Gaussian Plum Model Report(Dr.Sujata Ray)/ [4 dirs, 47 files]</li>
+<ul>
+<li>12month_windspeed.csv</li>
+<li>1st Plot.pdf</li>
+<li>2d plot.jpg</li>
+<li>3d plot.jpg</li>
+<li>3d.py</li>
+<li>Assessment of Suspended Particulate Matter (SPM) Dispersion from Chandrapur Super Thermal Power Plant Using Gaussian Plume Model and Its Health Impacts.pdf</li>
+<li>Bakreshwar Thermal Power Station.ipynb</li>
+<li>Bibliography_Chandrapur.docx</li>
+<li>chandrapur-district-map.jpg</li>
+<li>Chandrapur.docx</li>
+<li>Chandrapur.odt</li>
+<li>Chandrapur_Project_by_Kingshuk.docx</li>
+<li>Chandrapur_Project_by_Kingshuk.pdf</li>
+<li>CO2_Emission_Analysis.docx</li>
+<li>code of U_h calculation.png</li>
+<li>code.jpg.png</li>
+<li>code_3d - Copy.jpg.png</li>
+<li>code_3d.png</li>
+<li>create-a-gaussian-plume-model-of-co2-emission-rate-in-chandrapur-over-the-last-4-years.docx</li>
+<li>create-a-gaussian-plume-model-of-co2-emission-rate-in-chandrapur-over-the-last-4-years.pdf</li>
+<li>d.py</li>
+<li>data.csv</li>
+<li>EN08_Emissions_intensity (1).pdf</li>
+<li>EN08_Emissions_intensity.pdf</li>
+<li>ES Lab project (Final).ipynb</li>
+<li>Estimates of Emissions from Coal Fired Thermal Power Plants in India.pdf</li>
+<li>figure_1_thumb[2].png</li>
+<li>import numpy as np.py</li>
+<li>introduction-to-environmental-engineering-and-science_compress.pdf</li>
+<li>introduction-to-environmental-engineering.pdf</li>
+<li>output.png</li>
+<li>Plant 7.png</li>
+<li>Plant 8.png</li>
+<li>Plant 9.png</li>
+<li>Plot-1.png</li>
+<li>Plot-2.png</li>
+<li>Plot-3.png</li>
+<li>Plot-4.png</li>
+<li>plot.png</li>
+<li>plot.py</li>
+<li>Screenshot_2025-02-12_133338-removebg-preview.png</li>
+<li>Screenshot_20250207_181336_Samsung Notes.jpg</li>
+<li>Tharmal_power_plant.ipynb</li>
+<li>u_H values list.txt</li>
+<li>w.png</li>
+<li>WBPDCL 35 Annual Report 2019-20.pdf</li>
+<li>windspeed.csv</li>
+<li>Chandrapur_Project/ [0 dirs, 9 files]</li>
+<ul>
+<li>CEPI_Action Plan_Chandrapur.pdf</li>
+<li>Chandrapur SA&EI Report_Mar2022.pdf</li>
+<li>Chandrapur Thermal Power Station.txt</li>
+<li>Chandrapur_Super_Thermal_Power_Station__CSTPS__Data_Compilation_for_Gaussian_Plume_Model.pdf</li>
+<li>Effect of air pollution by thermal power plant in Chandrapur district.pdf</li>
+<li>Health-impacts-of-Chandrapur-Super-Thermal-Power-Station-Maharashtra.pdf</li>
+<li>MoEF&CC_Six Monthly EC Compliance report for period of January 2024 - June 2024 for CSTPS Chandrapur_20241014134835673.pdf</li>
+<li>Powerplant.pdf</li>
+<li>Study report on FGD installation at TPPs in India_UL.pdf</li>
+</ul></li>
+<li>ES_LAB_Project/ [1 dirs, 8 files]</li>
+<ul>
+<li>Chandrapur.docx</li>
+<li>Chandrapur.odt</li>
+<li>CO2_Emission_Analysis.docx</li>
+<li>create-a-gaussian-plume-model-of-co2-emission-rate-in-chandrapur-over-the-last-4-years.docx</li>
+<li>create-a-gaussian-plume-model-of-co2-emission-rate-in-chandrapur-over-the-last-4-years.pdf</li>
+<li>import numpy as np.py</li>
+<li>introduction-to-environmental-engineering.pdf</li>
+<li>Tharmal_power_plant.ipynb</li>
+<li>Chandrapur_Project/ [0 dirs, 9 files]</li>
+<ul>
+<li>CEPI_Action Plan_Chandrapur.pdf</li>
+<li>Chandrapur SA&EI Report_Mar2022.pdf</li>
+<li>Chandrapur Thermal Power Station.txt</li>
+<li>Chandrapur_Super_Thermal_Power_Station__CSTPS__Data_Compilation_for_Gaussian_Plume_Model.pdf</li>
+<li>Effect of air pollution by thermal power plant in Chandrapur district.pdf</li>
+<li>Health-impacts-of-Chandrapur-Super-Thermal-Power-Station-Maharashtra.pdf</li>
+<li>MoEF&CC_Six Monthly EC Compliance report for period of January 2024 - June 2024 for CSTPS Chandrapur_20241014134835673.pdf</li>
+<li>Powerplant.pdf</li>
+<li>Study report on FGD installation at TPPs in India_UL.pdf</li>
+</ul></li>
+</ul></li>
+<li>New folder/ [0 dirs, 23 files]</li>
+<ul>
+<li>1st Plot.pdf</li>
+<li>chandrapur-district-map.jpg</li>
+<li>Chandrapur_Project_by_Kingshuk.docx</li>
+<li>create-a-gaussian-plume-model-of-co2-emission-rate-in-chandrapur-over-the-last-4-years.docx</li>
+<li>create-a-gaussian-plume-model-of-co2-emission-rate-in-chandrapur-over-the-last-4-years.pdf</li>
+<li>EN08_Emissions_intensity.pdf</li>
+<li>Estimates of Emissions from Coal Fired Thermal Power Plants in India.pdf</li>
+<li>http___cdn.cseindia.org_attachments_0.73418000_1619501830_coal-based-thermal-power-plants-factsheet.pdf</li>
+<li>import numpy as np.py</li>
+<li>Mo-06-2023-06-13-59Bandel Thermal Power StationWBPDC.pdf</li>
+<li>output.png</li>
+<li>Plate Tectonics Continental Drift and Mountain Building (Wolfgang Frisch, Martin Meschede etc.).pdf</li>
+<li>Plot-1.png</li>
+<li>Plot-2.png</li>
+<li>Plot-3.png</li>
+<li>Plot-4.png</li>
+<li>sagardighi.pdf</li>
+<li>Screenshot_20250207_181336_Samsung Notes.jpg</li>
+<li>Stefan_Boltzmann Error analysis.pdf</li>
+<li>Stefan_Boltzmann.pdf</li>
+<li>Tharmal_power_plant.ipynb</li>
+<li>u_H values list.txt</li>
+<li>WBPDCL 35 Annual Report 2019-20.pdf</li>
+</ul></li>
+<li>Userful Resources/ [3 dirs, 0 files]</li>
+<ul>
+<li>Plots/ [0 dirs, 8 files]</li>
+<ul>
+<li>Average Gaussian Plume Centerline Concentration over 6 Months.png</li>
+<li>gaussian_plume_rotation.gif</li>
+<li>Monthly Centerline Concentrations for Unit-7.png</li>
+<li>Monthly Centerline Concentrations for Unit-8.png</li>
+<li>Monthly Centerline Concentrations for Unit-9.png</li>
+<li>Unit 7 3D plot for a year.png</li>
+<li>Unit 8 3D plot for a year.png</li>
+<li>Unit 9 3D plot for a year.png</li>
+</ul></li>
+<li>Python files/ [0 dirs, 3 files]</li>
+<ul>
+<li>2d plot.py</li>
+<li>3d plot with gif type.py</li>
+<li>3d plot.py</li>
+</ul></li>
+<li>Resources/ [0 dirs, 9 files]</li>
+<ul>
+<li>CEPI_Action Plan_Chandrapur.pdf</li>
+<li>Chandrapur SA&EI Report_Mar2022.pdf</li>
+<li>Chandrapur Thermal Power Station.txt</li>
+<li>Chandrapur_Super_Thermal_Power_Station__CSTPS__Data_Compilation_for_Gaussian_Plume_Model.pdf</li>
+<li>Effect of air pollution by thermal power plant in Chandrapur district.pdf</li>
+<li>Health-impacts-of-Chandrapur-Super-Thermal-Power-Station-Maharashtra.pdf</li>
+<li>MoEF&CC_Six Monthly EC Compliance report for period of January 2024 - June 2024 for CSTPS Chandrapur_20241014134835673.pdf</li>
+<li>Powerplant.pdf</li>
+<li>Study report on FGD installation at TPPs in India_UL.pdf</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li>PaleoBiology Sample Biasing(Dr.Srubhronil Mondal)/ [2 dirs, 13 files]</li>
+<ul>
+<li>1.dat</li>
+<li>2nd year Class Data.csv</li>
+<li>2nd year Class Data.csv.xlsx</li>
+<li>diversity-curve.png</li>
+<li>Lab manual for paleobiology.txt</li>
+<li>Lab_Manual_for_Paleobiology_Analysis.pdf</li>
+<li>Objectives.txt</li>
+<li>Occuarances vs latitute.png</li>
+<li>Paleobiology Sampling Bias Analysis.pdf</li>
+<li>Paleobiology Sampling Bias Analysis.zip</li>
+<li>Paleobiology_Sampling_Bias_Analysis.pdf</li>
+<li>pastsetup5.0.2.zip</li>
+<li>pbdb_data.csv</li>
+<li>Graphs/ [0 dirs, 12 files]</li>
+<ul>
+<li>Creatacious occ vs paleolat.jpg</li>
+<li>Creatacious occ vs time.jpg</li>
+<li>Jurassic occ vs paleolat.jpg</li>
+<li>Jurassic occ vs time.jpg</li>
+<li>OCCURANCE VS AGE FOR CRETACEOUS PERIOD from Paleobiology website.png</li>
+<li>OCCURANCE VS AGE FOR JURASSIC PERIOD from Paleobiology website.png</li>
+<li>OCCURANCE VS AGE FOR TRIASSIC PERIOD from Paleobiology website.png</li>
+<li>OCCURANCE VS PALEOLATITUTE FOR CRETACEOUS PERIOD from Paleobiology website.png</li>
+<li>OCCURANCE VS PALEOLATITUTE FOR JURASSIC PERIOD from Paleobiology website.png</li>
+<li>OCCURANCE VS PALEOLATITUTE FOR TRIASSIC PERIOD from Paleobiology website.png</li>
+<li>Triassic occ vs paleolat.jpg</li>
+<li>Triassic occ vs time.jpg</li>
+</ul></li>
+<li>Paleobiology Sampling Bias Analysis/ [0 dirs, 22 files]</li>
+<ul>
+<li>Creatacious occ vs paleolat.jpg</li>
+<li>Creatacious occ vs time.jpg</li>
+<li>Cretaceous_Diversity.jpg</li>
+<li>Cretaceous_Shannon.jpg</li>
+<li>IISER-K_Logo.png</li>
+<li>Jurassic occ vs paleolat.jpg</li>
+<li>Jurassic occ vs time.jpg</li>
+<li>Jurassic_Diversity.jpg</li>
+<li>Jurassic_Shannon.jpg</li>
+<li>main.pdf</li>
+<li>main.synctex.gz</li>
+<li>main.tex</li>
+<li>OCCURANCE VS AGE FOR CRETACEOUS PERIOD from Paleobiology website.png</li>
+<li>OCCURANCE VS AGE FOR JURASSIC PERIOD from Paleobiology website.png</li>
+<li>OCCURANCE VS AGE FOR TRIASSIC PERIOD from Paleobiology website.png</li>
+<li>OCCURANCE VS PALEOLATITUTE FOR CRETACEOUS PERIOD from Paleobiology website.png</li>
+<li>OCCURANCE VS PALEOLATITUTE FOR JURASSIC PERIOD from Paleobiology website.png</li>
+<li>OCCURANCE VS PALEOLATITUTE FOR TRIASSIC PERIOD from Paleobiology website.png</li>
+<li>Triassic occ vs paleolat.jpg</li>
+<li>Triassic occ vs time.jpg</li>
+<li>Triassic_Diversity.jpg</li>
+<li>Triassic_Shannon.jpg</li>
+</ul></li>
+</ul></li>
+<li>Paleontology(Dr. Subhronil Mondal)/ [0 dirs, 7 files]</li>
+<ul>
+<li>Paleontology_Lab_Report_AC23MS088.pdf</li>
+<li>Paleontology_Lab_Report_BJS23MS133.pdf</li>
+<li>Paleontology_Lab_Report_DC23MS0256.pdf</li>
+<li>Paleontology_Lab_Report_KM23MS005.pdf</li>
+<li>Paleontology_Lab_Report_SC23MS100.pdf</li>
+<li>Paleontology_Lab_Report_SG23MS045.pdf</li>
+<li>subhronil lab report kingshuk.pdf</li>
+</ul></li>
+<li>QGIS Project(Dr. Manoj Kumar Jaiswal)/ [1 dirs, 5 files]</li>
+<ul>
+<li>After Modified.pdf</li>
+<li>Mount_Marcy_New_York_USGS_topo_map_1979_modified.tif</li>
+<li>QGIS_Hydrology_Project_Report.pdf</li>
+<li>subsidiary map 1.pdf</li>
+<li>subsidiary map 2.pdf</li>
+<li>Files/ [0 dirs, 7 files]</li>
+<ul>
+<li>Mount_Marcy.gpkg</li>
+<li>Mount_Marcy.gpkg-shm</li>
+<li>Mount_Marcy.gpkg-wal</li>
+<li>Mount_Marcy_New_York_USGS_topo_map_1979.JPG.aux.xml</li>
+<li>Mount_Marcy_New_York_USGS_topo_map_1979.JPG.points</li>
+<li>Mount_Marcy_New_York_USGS_topo_map_1979_modified.tif.aux.xml</li>
+<li>project.qgz</li>
+</ul></li>
+</ul></li>
+<li>qgis_hydrological_dataset/ [1 dirs, 0 files]</li>
+<ul>
+<li>qgis_hydrological_dataset/ [6 dirs, 0 files]</li>
+<ul>
+<li>Chapter_1/ [0 dirs, 1 files]</li>
+<ul>
+<li>Mount_Marcy_New_York_USGS_topo_map_1979.JPG</li>
+</ul></li>
+<li>Chapter_2/ [0 dirs, 2 files]</li>
+<ul>
+<li>KNMI_20130901_tday.xls</li>
+<li>KNMI_stations.xls</li>
+</ul></li>
+<li>Chapter_3/ [0 dirs, 4 files]</li>
+<ul>
+<li>buildg.tif</li>
+<li>dtm.tif</li>
+<li>gwlevel.tif</li>
+<li>roads.tif</li>
+</ul></li>
+<li>Chapter_4/ [0 dirs, 10 files]</li>
+<ul>
+<li>boundingbox.cpg</li>
+<li>boundingbox.dbf</li>
+<li>boundingbox.prj</li>
+<li>boundingbox.qpj</li>
+<li>boundingbox.shp</li>
+<li>boundingbox.shx</li>
+<li>n50_e005_1arc_v3.tif</li>
+<li>n50_e006_1arc_v3.tif</li>
+<li>n51_e005_1arc_v3.tif</li>
+<li>n51_e006_1arc_v3.tif</li>
+</ul></li>
+<li>Chapter_6/ [1 dirs, 5 files]</li>
+<ul>
+<li>catchpolygons.dbf</li>
+<li>catchpolygons.prj</li>
+<li>catchpolygons.qpj</li>
+<li>catchpolygons.shp</li>
+<li>catchpolygons.shx</li>
+<li>corine_2018_subset/ [2 dirs, 3 files]</li>
+<ul>
+<li>CLC2018_CLC2018_V2018_20b2_subset.sqlite</li>
+<li>readme_CLC2018_CLC2018_V2018_20b2.txt</li>
+<li>readme_V20b2.txt</li>
+<li>Legend/ [0 dirs, 8 files]</li>
+<ul>
+<li>clc_colortable_93_vectorversion2.lyr</li>
+<li>CLC_legend.csv</li>
+<li>clc_legend.dbf</li>
+<li>clc_legend.qml</li>
+<li>clc_legend.sld</li>
+<li>clc_legend.txt</li>
+<li>clc_legend.xls</li>
+<li>clc_legend_qgis.txt</li>
+</ul></li>
+<li>Metadata/ [0 dirs, 1 files]</li>
+<ul>
+<li>CLC2018_CLC2018_V2018_20b2.xml</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li>Chapter_7/ [0 dirs, 1 files]</li>
+<ul>
+<li>MapComposition.gpkg</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li>Water DEM model/ [0 dirs, 2 files]</li>
+<ul>
+<li>ES2205_SKM.pdf</li>
+<li>SKM_Lab_Copy.pdf</li>
+</ul></li>
+</ul></li>
+<li>Environment & Life(ES2204)/ [3 dirs, 0 files]</li>
+<ul>
+<li>Environmental Science(Dr. Gopala Krishna Darbha)/ [0 dirs, 4 files]</li>
+<ul>
+<li>Darbha Classnotes.pdf</li>
+<li>GKD1.pdf</li>
+<li>GKD2.pdf</li>
+<li>Mercury_as_an_Environmental_Contaminant.pdf</li>
+</ul></li>
+<li>Environmental Science(Dr. Sujata Ray)/ [0 dirs, 14 files]</li>
+<ul>
+<li>2023_PYQ_Environmental_science_solution_ES2204.pdf</li>
+<li>23.01.09.pptx</li>
+<li>23.02.01.pptx</li>
+<li>a.pdf</li>
+<li>Ambient Temperature Profile with Inversions and the Dry Adiabatic Lapse Rate.png</li>
+<li>Diurnal_Variation_of_NO__NO2__and_O3_in_Los_Angeles.pdf</li>
+<li>Gaussian_Plume_Model.pdf</li>
+<li>Global_Temperature_and_Isotope_Analysis.pdf</li>
+<li>Interpretation_of_Recent_Global_CO2_Concentrations.pdf</li>
+<li>introduction-to-environmental-engineering-and-science_compress.pdf</li>
+<li>lecture 22.01.31 (1).pptx</li>
+<li>q2.png</li>
+<li>WhatsApp Image 2025-02-27 at 07.46.15_d47d7f3c.jpg</li>
+<li>WhatsApp Image 2025-02-27 at 09.03.26_c5925257.jpg</li>
+</ul></li>
+<li>Plaeobiology(Dr. Subronil Mondal)/ [1 dirs, 6 files]</li>
+<ul>
+<li>Paleolatitudinal_Sampling_Bias__Phanerozoic_Species_Diversity__and_the_End_Permian_Extinction.pdf</li>
+<li>Papers.pdf</li>
+<li>SNM class slides.pdf</li>
+<li>Species_Diversity_and_Sedimentary_Rock_Data.pdf</li>
+<li>Taxonomic_Diversity_during_the_Phanerozoic.pdf</li>
+<li>Term paper Dr.Mondal.pdf</li>
+<li>Resources/ [0 dirs, 7 files]</li>
+<ul>
+<li>2nd year class PPT.pdf</li>
+<li>Allison and Briggs, 1993-lat variation in sampling.pdf</li>
+<li>Alroy et al., 2008-Phanrozoic diversity.pdf</li>
+<li>Raup, 1972-bias contrl diversity.pdf</li>
+<li>Raup, 1976a-rock vol respnsible for diversity.pdf</li>
+<li>SNM class 1-2.pdf</li>
+<li>SNM class 5 .pdf</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li>Introduction to Computation(CS2201)/ [8 dirs, 12 files]</li>
+<ul>
+<li>23MS005 ENDSEM EXAM.zip</li>
+<li>CS2201 Classtest Preparations.ipynb</li>
+<li>data-ungradedset.csv</li>
+<li>Endsem Exam.ipynb</li>
+<li>KM23MS005_CLASSTEST_1.zip</li>
+<li>KM23MS005_CLASSTEST_2.zip</li>
+<li>KM23MS005_CLASSTEST_3.zip</li>
+<li>Lab practice problems_ CS2201 2025.pdf</li>
+<li>Matplotlib docs.pdf</li>
+<li>numpy-user.pdf</li>
+<li>scikit-learn-docs.pdf</li>
+<li>scipy-doc-1.8.1.pdf</li>
+<li>23MS005 ENDSEM EXAM/ [1 dirs, 0 files]</li>
+<ul>
+<li>23MS005 ENDSEM EXAM/ [0 dirs, 5 files]</li>
+<ul>
+<li>Endsem Exam.ipynb</li>
+<li>question_no_1.py</li>
+<li>question_no_2.py</li>
+<li>question_no_3.py</li>
+<li>question_no_4.py</li>
+</ul></li>
+</ul></li>
+<li>23Ms085-CT3/ [1 dirs, 0 files]</li>
+<ul>
+<li>class_test-3/ [0 dirs, 3 files]</li>
+<ul>
+<li>q1.py</li>
+<li>q2.py</li>
+<li>q3.py</li>
+</ul></li>
+</ul></li>
+<li>Classtest-3 23MS005/ [1 dirs, 0 files]</li>
+<ul>
+<li>Classtest-3 23MS005/ [0 dirs, 5 files]</li>
+<ul>
+<li>1-a-scipy.py</li>
+<li>1-b-original.py</li>
+<li>2.py</li>
+<li>3.py</li>
+<li>Classtest 3 .ipynb</li>
+</ul></li>
+</ul></li>
+<li>CS Classtest/ [3 dirs, 4 files]</li>
+<ul>
+<li>CS all Classtest Group Combine.ipynb</li>
+<li>KM23MS005_CLASSTEST_1.ipynb</li>
+<li>KM23MS005_CLASSTEST_2.ipynb</li>
+<li>KM23MS005_CLASSTEST_3.ipynb</li>
+<li>Classtest 1/ [0 dirs, 4 files]</li>
+<ul>
+<li>ClassTest1-MondayGroup.pdf</li>
+<li>ClassTest1-ThursdayGroup.pdf</li>
+<li>ClassTest1-TuesdayGroup.pdf</li>
+<li>ClassTest1-WednesdayGroup.pdf</li>
+</ul></li>
+<li>Classtest 2/ [0 dirs, 4 files]</li>
+<ul>
+<li>Monday_Test2.pdf</li>
+<li>Thursday_Test2.pdf</li>
+<li>Tuesday_Test2.pdf</li>
+<li>Wednesday_Test2.pdf</li>
+</ul></li>
+<li>Classtest 3/ [0 dirs, 4 files]</li>
+<ul>
+<li>ClassTest3-MondayGroup.pdf</li>
+<li>ClassTest3-ThursdayGroup.pdf</li>
+<li>ClassTest3-TuesdayGroup.pdf</li>
+<li>ClassTest3-WednesdayGroup.pdf</li>
+</ul></li>
+</ul></li>
+<li>Own Notebook/ [0 dirs, 6 files]</li>
+<ul>
+<li>Codes_by_Kripabandhu.ipynb</li>
+<li>CS2201 Classtest Preparations.ipynb</li>
+<li>Extras.ipynb</li>
+<li>Matplotlib Tutorial.ipynb</li>
+<li>plot.png</li>
+<li>python_learning_notebook.ipynb</li>
+</ul></li>
+<li>Question Set/ [0 dirs, 9 files]</li>
+<ul>
+<li>day_1.ipynb</li>
+<li>day_2.ipynb</li>
+<li>day_3.ipynb</li>
+<li>day_4.ipynb</li>
+<li>day_5.ipynb</li>
+<li>day_6.ipynb</li>
+<li>day_7.ipynb</li>
+<li>day_8.ipynb</li>
+<li>day_9.ipynb</li>
+</ul></li>
+<li>tukly/ [1 dirs, 13 files]</li>
+<ul>
+<li>bisection.py</li>
+<li>code.txt</li>
+<li>data-ungradedset.csv</li>
+<li>integration.py</li>
+<li>IntroductionToComputation-Lecture5.pdf</li>
+<li>kmeans1.py</li>
+<li>kmeans2.py</li>
+<li>kNN.py</li>
+<li>kNN_test.py</li>
+<li>newton_rapson.py</li>
+<li>NumPy.pdf</li>
+<li>tabulation.py</li>
+<li>tebulation.py</li>
+<li>Tukly/ [0 dirs, 4 files]</li>
+<ul>
+<li>quize.py</li>
+<li>TUK1.py</li>
+<li>TUK2.py</li>
+<li>TUK3.py</li>
+</ul></li>
+</ul></li>
+<li>Welearn/ [1 dirs, 9 files]</li>
+<ul>
+<li>classification.pdf</li>
+<li>clustering.pdf</li>
+<li>CS-1101_Slides.pdf</li>
+<li>data-ungradedset.csv</li>
+<li>IntroductionToComputation-Lecture1.pdf</li>
+<li>IntroductionToComputation-Lecture2_new.pdf</li>
+<li>IntroductionToComputation-Lecture3-corrected.pdf</li>
+<li>IntroductionToComputation-Lecture5.pdf</li>
+<li>NumPy.pdf</li>
+<li>Codes/ [0 dirs, 11 files]</li>
+<ul>
+<li>bisection1.py</li>
+<li>integration-new.py</li>
+<li>kmeans1.py</li>
+<li>LagrangeInterpolation1.py</li>
+<li>NewtonForward.py</li>
+<li>newtonRaphson1.py</li>
+<li>numpyVsList-space.py</li>
+<li>numpyVsList-time.py</li>
+<li>tabular.py</li>
+<li>tabular1.py</li>
+<li>universal_fn.py</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li>Math Method/ [8 dirs, 1 files]</li>
+<ul>
+<li>Groups.pdf</li>
+<li>Assesments/ [0 dirs, 19 files]</li>
+<ul>
+<li>10 to 17 and 20.pdf</li>
+<li>10_1.pdf</li>
+<li>10_2.pdf</li>
+<li>10_3.pdf</li>
+<li>10_4.pdf</li>
+<li>11.pdf</li>
+<li>12.pdf</li>
+<li>13.pdf</li>
+<li>14.pdf</li>
+<li>15.pdf</li>
+<li>16.pdf</li>
+<li>17.pdf</li>
+<li>20.pdf</li>
+<li>Combine Solution of 2nd order ODE.pdf</li>
+<li>Differential_Equations_14__16__Questions__Solutions__and_Plots.pdf</li>
+<li>Solutions_for_Problems_33_and_34.pdf</li>
+<li>Solutions_to_13_Homogenous_Differential_Equations.pdf</li>
+<li>Solutions_to_Boundary_Value_Problems__25__32_.pdf</li>
+<li>Solutions_to_Initial_Value_Problems__17__24_.pdf</li>
+</ul></li>
+<li>Books/ [0 dirs, 2 files]</li>
+<ul>
+<li>Instructor's Solutions for Mathematical Methods for Physics - Riley, Hobson and Bence.pdf</li>
+<li>Riley_ Hobson_ Bence_MathMethods_ Phys_Engnr_3Ed_2006.pdf</li>
+</ul></li>
+<li>Classtest Question  & Solution/ [0 dirs, 9 files]</li>
+<ul>
+<li>midsem_2025.pdf</li>
+<li>midsem_2025_ans.pdf</li>
+<li>PH2204_2025_CT-I.pdf</li>
+<li>PH2204_2025_CT-II.pdf</li>
+<li>PH2204_2025_CT-III.pdf</li>
+<li>PH2204_2025_CT-III_sol.pdf</li>
+<li>PH2204_2025_CT-II_sol.pdf</li>
+<li>PH2204_2025_CT-I_sol.pdf</li>
+<li>Practice_Problem_ClassTest-I.pdf</li>
+</ul></li>
+<li>Complex Analysis/ [0 dirs, 4 files]</li>
+<ul>
+<li>cmplx_pactice_set_I.pdf</li>
+<li>complex analysis.pdf</li>
+<li>Complex_Analysis_Practice_Set_I_Solutions.pdf</li>
+<li>Properties_of_Complex_Conjugates.pdf</li>
+</ul></li>
+<li>Fourier Series & Fourier Transform/ [0 dirs, 2 files]</li>
+<ul>
+<li>fourier-series.pdf</li>
+<li>ftransforms.pdf</li>
+</ul></li>
+<li>Made Your Own Paper/ [0 dirs, 1 files]</li>
+<ul>
+<li>Math_Method_Model_Question_Paper.pdf</li>
+</ul></li>
+<li>Solution My side/ [0 dirs, 2 files]</li>
+<ul>
+<li>Math_Methods_Class_Test_1_Solutions_with_Questions.pdf</li>
+<li>Question no 3 Classtest 1.pdf</li>
+</ul></li>
+<li>Vector Calculus/ [0 dirs, 3 files]</li>
+<ul>
+<li>Derivations_of_Vector_Calculus_Identities.pdf</li>
+<li>LeviCivita.pdf</li>
+<li>Vecor_ID.pdf</li>
+</ul></li>
+</ul></li>
+<li>Mordern Physics Lab(PH2203)/ [6 dirs, 18 files]</li>
+<ul>
+<li>Comprehensive_Analysis_of_the_Velocity_of_Light_Experiment.pdf</li>
+<li>DATA SET FRANK HERTZ.opju</li>
+<li>DATA SET.opj</li>
+<li>DATA SET.opju</li>
+<li>Electron Diffraction.opj</li>
+<li>Electron Diffraction.xlsx</li>
+<li>Experimental_Analysis_of_Frank_Hertz_Experiment.pdf</li>
+<li>frank hertz data.txt</li>
+<li>Frank Hertz.pdf</li>
+<li>G-one.pdf</li>
+<li>I7_FHE.opj</li>
+<li>Lissajous figure.py</li>
+<li>lissajous_shift.gif</li>
+<li>Photo Electric Effect.opju</li>
+<li>Physics_lab.ipynb</li>
+<li>SB D1.pdf</li>
+<li>SB D2.pdf</li>
+<li>Velocity_of_Light.pdf</li>
+<li>G-One/ [0 dirs, 5 files]</li>
+<ul>
+<li>Book 1.pdf</li>
+<li>Book 2.pdf</li>
+<li>Book 3.pdf</li>
+<li>G-one combined (Frank hertz).ogg</li>
+<li>G-one.pdf</li>
+</ul></li>
+<li>Graph/ [0 dirs, 3 files]</li>
+<ul>
+<li>Graph 1.pdf</li>
+<li>Graph 2.pdf</li>
+<li>Graph 3.pdf</li>
+</ul></li>
+<li>Modern Physics Lab Manuals/ [0 dirs, 12 files]</li>
+<ul>
+<li>2nd_Year_Lab_Modern_Physics_2025.pdf</li>
+<li>ElectronDiffraction.MOV</li>
+<li>Electron_diffraction.pdf</li>
+<li>FrankHertz.MOV</li>
+<li>Frank_Hertz_Experiment.pdf</li>
+<li>PhotoElectricEffect.MOV</li>
+<li>Photo_electric_Effect.pdf</li>
+<li>StefanBoltzman.MOV</li>
+<li>Stefan_Boltzman.pdf</li>
+<li>VelocityOfLight.MOV</li>
+<li>Velocity_of_Light.pdf</li>
+<li>Velocity_of_Light1.pdf</li>
+</ul></li>
+<li>Physics Lab/ [1 dirs, 7 files]</li>
+<ul>
+<li>Comprehensive_Analysis_of_the_Velocity_of_Light_Experiment.pdf</li>
+<li>DATA SET FRANK HERTZ.opju</li>
+<li>DATA SET.opju</li>
+<li>Experimental_Analysis_of_Frank_Hertz_Experiment.pdf</li>
+<li>Frank Hertz.pdf</li>
+<li>G-one.pdf</li>
+<li>Velocity_of_Light.pdf</li>
+<li>Viva Questiona and Answer for Modern Physics Lab/ [0 dirs, 5 files]</li>
+<ul>
+<li>Comparison_of_Figures_3_and_4_in_the_Frank_Hertz_Experiment_Manual.pdf</li>
+<li>Electron_Diffraction_Experiment__Viva_Q_A.pdf</li>
+<li>Frank_Hertz_Experiment__Viva_Q_A.pdf</li>
+<li>Operating_Principle_of_the_Frank_Hertz_Experiment.pdf</li>
+<li>Photoelectric_Effect_Experiment__Viva_Q_A.pdf</li>
+</ul></li>
+</ul></li>
+<li>Viva/ [0 dirs, 5 files]</li>
+<ul>
+<li>Comparison_of_Figures_3_and_4_in_the_Frank_Hertz_Experiment_Manual.pdf</li>
+<li>Electron_Diffraction_Experiment__Viva_Q_A.pdf</li>
+<li>Frank_Hertz_Experiment__Viva_Q_A.pdf</li>
+<li>Operating_Principle_of_the_Frank_Hertz_Experiment.pdf</li>
+<li>Photoelectric_Effect_Experiment__Viva_Q_A.pdf</li>
+</ul></li>
+<li>Viva Questiona and Answer for Modern Physics Lab/ [0 dirs, 5 files]</li>
+<ul>
+<li>Comparison_of_Figures_3_and_4_in_the_Frank_Hertz_Experiment_Manual.pdf</li>
+<li>Electron_Diffraction_Experiment__Viva_Q_A.pdf</li>
+<li>Frank_Hertz_Experiment__Viva_Q_A.pdf</li>
+<li>Operating_Principle_of_the_Frank_Hertz_Experiment.pdf</li>
+<li>Photoelectric_Effect_Experiment__Viva_Q_A.pdf</li>
+</ul></li>
+</ul></li>
+<li>Quantum Mechanics(PH2201)/ [10 dirs, 9 files]</li>
+<ul>
+<li>Hydrogen atom.pdf</li>
+<li>LectureSet1_merged.pdf</li>
+<li>Quantum Mechanics After midsem part 1.pdf</li>
+<li>Quantum Mechanics after Midsem part 2.pdf</li>
+<li>Quantum Mechanics before Midsem.pdf</li>
+<li>Quantum Mechanics ClassNotes.pdf</li>
+<li>Quantum_Mechanics_Classtest_1_Paper_2025.pdf</li>
+<li>Quantum_Mechanics_Classtest_2_Paper_2025.pdf</li>
+<li>Quantum_Mechanics_Midsem_Question_Paper.pdf</li>
+<li>Assignments Solutions/ [0 dirs, 6 files]</li>
+<ul>
+<li>Kingshuk Mondal 23MS005 Assignment-1 Quantum Mechanics.pdf</li>
+<li>Kingshuk Mondal 23MS005 Assignment-2 Quantum Mechanics.pdf</li>
+<li>Kingshuk Mondal 23MS005 Assignment-3 Quantum Mechanics .pdf</li>
+<li>Kingshuk Mondal 23MS005 Assignment-4 Quantum Mechanics.pdf</li>
+<li>Kingshuk Mondal 23MS005 Assignment-5 Quantum Mechanics.pdf</li>
+<li>Kingshuk Mondal 23MS005 Quantum Mechanics Assignment 6.pdf</li>
+</ul></li>
+<li>Books/ [0 dirs, 7 files]</li>
+<ul>
+<li>(2nd Edition) David J. Griffiths-Introduction to Quantum Mechanics-Pearson Prentice Hall (2004).pdf</li>
+<li>MIT Lecture Notes of Quantum Mechanics_removed.pdf</li>
+<li>QM_Review.pdf</li>
+<li>Quantum Mechanics before Midsem by Griffith Book.pdf</li>
+<li>Quantum_Harmonic_Oscillator.pdf</li>
+<li>Quantum_Mechanics_Notes.pdf</li>
+<li>Time_Evolution_of_a_Free_Particle_s_Wave_Packet.pdf</li>
+</ul></li>
+<li>Classnotes from sir/ [0 dirs, 15 files]</li>
+<ul>
+<li>HydrogenAtom1.pdf</li>
+<li>LectureSet1.pdf</li>
+<li>LectureSet1_supplementary.pdf</li>
+<li>LectureSet2.pdf</li>
+<li>LectureSet3.pdf</li>
+<li>LectureSet4.pdf</li>
+<li>LectureSet5.pdf</li>
+<li>LectureSet6.pdf</li>
+<li>LectureSet7.pdf</li>
+<li>LectureSet8.pdf</li>
+<li>LectureSet9.pdf</li>
+<li>Mermin-PhysToday1985.pdf</li>
+<li>PH2201_Tutorial 1_Sol.pdf</li>
+<li>Physics.18.24.pdf</li>
+<li>Picasso_Bull.pdf</li>
+</ul></li>
+<li>code book/ [0 dirs, 4 files]</li>
+<ul>
+<li>Code book.ipynb</li>
+<li>combine pdf for griffith solution.py</li>
+<li>Finite wall animation.py</li>
+<li>infinite_square_well.gif</li>
+</ul></li>
+<li>Notes/ [0 dirs, 3 files]</li>
+<ul>
+<li>after class test 2.pdf</li>
+<li>Finite Potential Well.pdf</li>
+<li>Quantum Mechanics before Midsem.pdf</li>
+</ul></li>
+<li>Problem sheet/ [0 dirs, 10 files]</li>
+<ul>
+<li>PS1.pdf</li>
+<li>PS2.pdf</li>
+<li>PS3.pdf</li>
+<li>PS4.pdf</li>
+<li>PS5.pdf</li>
+<li>PS6.pdf</li>
+<li>Tut1.pdf</li>
+<li>Tut2_Q.pdf</li>
+<li>Tut3_Q.pdf</li>
+<li>Tut4_Q.pdf</li>
+</ul></li>
+<li>Quantum Mechanics/ [1 dirs, 0 files]</li>
+<ul>
+<li>code book/ [0 dirs, 1 files]</li>
+<ul>
+<li>Code book.ipynb</li>
+</ul></li>
+</ul></li>
+<li>Question paper/ [0 dirs, 1 files]</li>
+<ul>
+<li>20250224_210519.jpg</li>
+</ul></li>
+<li>Short Notes/ [0 dirs, 2 files]</li>
+<ul>
+<li>Orthogonality_of_Wavefunctions_in_an_Infinite_Square_Well_Potential.pdf</li>
+<li>PH_2201__Basic_QM__Spring_2025___Class_Test_1_Solution.pdf</li>
+</ul></li>
+<li>Textbook Solutions/ [2 dirs, 8 files]</li>
+<ul>
+<li>2_37.pdf</li>
+<li>2_38.pdf</li>
+<li>2_41.pdf</li>
+<li>Griffith Chapter 1 Detail Solution.pdf</li>
+<li>Griffith Chapter 2 Detail Solution.pdf</li>
+<li>GriffithsQMCh1p14.pdf</li>
+<li>Problem set 3 Solution QM.pdf</li>
+<li>Solution Manual to Introduction to Quantum Mechanics, 3rd edition (David J. Griffiths, Darrell F. Schroeter) (Z-Library).pdf</li>
+<li>Chapter 1/ [0 dirs, 18 files]</li>
+<ul>
+<li>1.1.pdf</li>
+<li>1.10.pdf</li>
+<li>1.11.pdf</li>
+<li>1.12.pdf</li>
+<li>1.13.pdf</li>
+<li>1.14.pdf</li>
+<li>1.15.pdf</li>
+<li>1.16.pdf</li>
+<li>1.17.pdf</li>
+<li>1.18.pdf</li>
+<li>1.2.pdf</li>
+<li>1.3.pdf</li>
+<li>1.4.pdf</li>
+<li>1.5.pdf</li>
+<li>1.6.pdf</li>
+<li>1.7.pdf</li>
+<li>1.8.pdf</li>
+<li>1.9.pdf</li>
+</ul></li>
+<li>Chapter 2/ [0 dirs, 64 files]</li>
+<ul>
+<li>2.1.pdf</li>
+<li>2.10.pdf</li>
+<li>2.11.pdf</li>
+<li>2.12.pdf</li>
+<li>2.13.pdf</li>
+<li>2.14.pdf</li>
+<li>2.15.pdf</li>
+<li>2.16.pdf</li>
+<li>2.17.pdf</li>
+<li>2.18.pdf</li>
+<li>2.19.pdf</li>
+<li>2.2.pdf</li>
+<li>2.20.pdf</li>
+<li>2.21.pdf</li>
+<li>2.22.pdf</li>
+<li>2.23.pdf</li>
+<li>2.24.pdf</li>
+<li>2.25.pdf</li>
+<li>2.26.pdf</li>
+<li>2.27.pdf</li>
+<li>2.28.pdf</li>
+<li>2.29.pdf</li>
+<li>2.3.pdf</li>
+<li>2.30.pdf</li>
+<li>2.31.pdf</li>
+<li>2.32.pdf</li>
+<li>2.33.pdf</li>
+<li>2.34.pdf</li>
+<li>2.35.pdf</li>
+<li>2.36.pdf</li>
+<li>2.37.pdf</li>
+<li>2.38.pdf</li>
+<li>2.39.pdf</li>
+<li>2.4.pdf</li>
+<li>2.40.pdf</li>
+<li>2.41.pdf</li>
+<li>2.42.pdf</li>
+<li>2.43.pdf</li>
+<li>2.44.pdf</li>
+<li>2.45.pdf</li>
+<li>2.46.pdf</li>
+<li>2.47.pdf</li>
+<li>2.48.pdf</li>
+<li>2.49.pdf</li>
+<li>2.5.pdf</li>
+<li>2.50.pdf</li>
+<li>2.51.pdf</li>
+<li>2.52.pdf</li>
+<li>2.53.pdf</li>
+<li>2.54.pdf</li>
+<li>2.55.pdf</li>
+<li>2.56.pdf</li>
+<li>2.57.pdf</li>
+<li>2.58.pdf</li>
+<li>2.59.pdf</li>
+<li>2.6.pdf</li>
+<li>2.60.pdf</li>
+<li>2.61.pdf</li>
+<li>2.62.pdf</li>
+<li>2.63.pdf</li>
+<li>2.64.pdf</li>
+<li>2.7.pdf</li>
+<li>2.8.pdf</li>
+<li>2.9.pdf</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li>Thermal Physics(PH2202)/ [4 dirs, 13 files]</li>
+<ul>
+<li>Carnot_PV.png</li>
+<li>Carnot_TS.png</li>
+<li>Equivalence_of_the_Kelvin_Planck_and_Clausius_Statements.pdf</li>
+<li>Heat and Thermodynamics (M. W. Zemansky, Richard H. Dittman) (Z-Library).pdf</li>
+<li>Mid-Semester.pdf</li>
+<li>PH2202_Thermal_Physics_Mid_Semester_Examination_Solutions_2025_Spring.pdf</li>
+<li>Thermal all Classtest questions.pdf</li>
+<li>Thermal all Homeworks.pdf</li>
+<li>Thermal_Physics_all_Classtest_Solution.pdf</li>
+<li>Thermal_physics_Complete_notes.pdf</li>
+<li>Thermal_Physics_Homework_Solutions_ALL.pdf</li>
+<li>Thermal_Physics_notes.pdf</li>
+<li>WhatsApp Image 2025-03-02 at 23.13.03_8f42c3c9.jpg</li>
+<li>Assignment solutions/ [0 dirs, 9 files]</li>
+<ul>
+<li>PH2202_Thermal_Physics_____Homework_1_Solutions.pdf</li>
+<li>PH2202_Thermal_Physics_____Homework_2_Solutions.pdf</li>
+<li>PH2202_Thermal_Physics_____Homework_3_Solutions.pdf</li>
+<li>PH2202_Thermal_Physics_____Homework_4_Solutions.pdf</li>
+<li>PH2202_Thermal_Physics_____Homework_5_Solutions.pdf</li>
+<li>Thermal_Physics_Homework_6_Solutions.pdf</li>
+<li>Thermal_Physics_Homework_7_Solutions.pdf</li>
+<li>Thermal_Physics_Homework_8_Solutions.pdf</li>
+<li>Thermal_Physics_Homework_9.pdf</li>
+</ul></li>
+<li>Classtest and Homework problem sheets/ [0 dirs, 15 files]</li>
+<ul>
+<li>CT_1.pdf</li>
+<li>CT_2.pdf</li>
+<li>CT_3.pdf</li>
+<li>CT_4.pdf</li>
+<li>CT_5.pdf</li>
+<li>CT_6.pdf</li>
+<li>HW_1.pdf</li>
+<li>HW_2.pdf</li>
+<li>HW_3.pdf</li>
+<li>HW_4.pdf</li>
+<li>HW_5.pdf</li>
+<li>HW_6.pdf</li>
+<li>HW_7.pdf</li>
+<li>HW_8.pdf</li>
+<li>HW_9.pdf</li>
+</ul></li>
+<li>Midsem/ [0 dirs, 20 files]</li>
+<ul>
+<li>2023 thermal physics midsem paper.pdf</li>
+<li>brayton_cycle.png</li>
+<li>carnot_cycle.png</li>
+<li>Carnot_Engine_Efficiency_Using_a_PV_Diagram.pdf</li>
+<li>cyclic_process.png</li>
+<li>HW_1.pdf</li>
+<li>HW_2.pdf</li>
+<li>HW_3.pdf</li>
+<li>HW_4.pdf</li>
+<li>HW_5.pdf</li>
+<li>PH2202_Thermal_Physics___Mid_Semester_Exam_Solutions_2023.pdf</li>
+<li>PH2202_Thermal_Physics_____Mid_Semester_Exam_2024 (1).pdf</li>
+<li>PH2202_Thermal_Physics_____Mid_Semester_Exam_2024.pdf</li>
+<li>q1plot.png</li>
+<li>q3_solution.png</li>
+<li>q4_solution.png</li>
+<li>question 4.png</li>
+<li>Thermal Physics Assignments Solutions all upto Midsem.pdf</li>
+<li>Thermal Physics Book upto Midsem.pdf</li>
+<li>Thermal Physics upto midsem classnotes.pdf</li>
+</ul></li>
+<li>PYQs/ [0 dirs, 5 files]</li>
+<ul>
+<li>Thermal physics 2023 End sem paper make up.pdf</li>
+<li>Thermal physics 2023 End sem paper.pdf</li>
+<li>Thermal physics 2024 End sem paper.pdf</li>
+<li>Thermal_Physics_2023_End_Semester_Solution.pdf</li>
+<li>Thermal_Physics_2024_End_Semester_Solution.pdf</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li>Welearn & Gmail Files/ [8 dirs, 5 files]</li>
+<ul>
+<li>.link_cache</li>
+<li>2025 2ND YEAR SPRING END SEMESTER SCHEDULE.pdf</li>
+<li>2025 2ND YEAR SPRING MID SEMESTER SCHEDULE FOR PE PREMAJOR.pdf</li>
+<li>2025_2ND_YEAR_SPRING_MID_SEMESTER_SCHEDULE.pdf</li>
+<li>CLASS SCHEDULE SPRING SEMESTER 2025.pdf</li>
+<li>CS2201/ [1 dirs, 12 files]</li>
+<ul>
+<li>classification.pdf</li>
+<li>clustering.pdf</li>
+<li>CS-1101_Slides.pdf</li>
+<li>data-ungradedset.csv</li>
+<li>IntroductionToComputation-Lecture1.pdf</li>
+<li>IntroductionToComputation-Lecture2_new.pdf</li>
+<li>IntroductionToComputation-Lecture3-corrected.pdf</li>
+<li>IntroductionToComputation-Lecture5.pdf</li>
+<li>Lab practice problems-solved.pdf</li>
+<li>Lab practice problems_ CS2201 2025-withSet9.pdf</li>
+<li>Lab practice problems_ CS2201 2025_withSolutions.pdf</li>
+<li>NumPy.pdf</li>
+<li>Codes/ [0 dirs, 11 files]</li>
+<ul>
+<li>bisection1.py</li>
+<li>integration-new.py</li>
+<li>kmeans1.py</li>
+<li>LagrangeInterpolation1.py</li>
+<li>NewtonForward.py</li>
+<li>newtonRaphson1.py</li>
+<li>numpyVsList-space.py</li>
+<li>numpyVsList-time.py</li>
+<li>tabular.py</li>
+<li>tabular1.py</li>
+<li>universal_fn.py</li>
+</ul></li>
+</ul></li>
+<li>ES2203/ [0 dirs, 15 files]</li>
+<ul>
+<li>2nd_year_Geomorph_lect_1_Introduction.pdf</li>
+<li>Geomorph_lect_aeolian_landforms.pdf</li>
+<li>Geomorph_lect_alluvial_fan_delta_terraces.pdf</li>
+<li>Geomorph_lect_drainage_pattern.pdf</li>
+<li>Geomorph_lect_fluvial_system.pdf</li>
+<li>Geomorph_lect_Glaciers_landforms.pdf</li>
+<li>Geomorph_lect_Shoreline_landforms.pdf</li>
+<li>Geomorph_lect_volcanic_landforms.pdf</li>
+<li>Hf-W and Mn-Cr system.pdf</li>
+<li>Isochron dating.pdf</li>
+<li>sample questions.pdf</li>
+<li>U-Pb and Pb-Pb dating.pdf</li>
+<li>U-series applications I.pdf</li>
+<li>U-series applications II.pdf</li>
+<li>U-series disequilbrium basics.pdf</li>
+</ul></li>
+<li>ES2204/ [0 dirs, 25 files]</li>
+<ul>
+<li>23.01.09.pdf</li>
+<li>23.01.09.pptx</li>
+<li>23.01.11.pdf</li>
+<li>23.01.11.pptx</li>
+<li>23.01.13.pdf</li>
+<li>23.01.13.pptx</li>
+<li>23.01.30.pdf</li>
+<li>23.01.30.pptx</li>
+<li>23.02.01.pdf</li>
+<li>23.02.01.pptx</li>
+<li>2nd year class PPT.pdf</li>
+<li>Allison and Briggs, 1993-lat variation in sampling.pdf</li>
+<li>Alroy et al., 2008-Phanrozoic diversity.pdf</li>
+<li>GKD1.pdf</li>
+<li>GKD2.pdf</li>
+<li>lecture 22.01.24.pdf</li>
+<li>lecture 22.01.24.pptx</li>
+<li>lecture 22.01.28.pdf</li>
+<li>lecture 22.01.28.pptx</li>
+<li>lecture 22.01.31.pdf</li>
+<li>lecture 22.01.31.pptx</li>
+<li>Raup, 1972-bias contrl diversity.pdf</li>
+<li>Raup, 1976a-rock vol respnsible for diversity.pdf</li>
+<li>SNM class 1-2.pdf</li>
+<li>SNM class 5 .pdf</li>
+</ul></li>
+<li>ES2205/ [0 dirs, 3 files]</li>
+<ul>
+<li>2nd year Class Data.csv</li>
+<li>Coagulation and flocculation_Water treatment.pdf</li>
+<li>SNM class 1.pdf</li>
+</ul></li>
+<li>PH2201/ [0 dirs, 25 files]</li>
+<ul>
+<li>Endsem_PH2201_QA_withTAinstructions.pdf</li>
+<li>HydrogenAtom1.pdf</li>
+<li>LectureSet1.pdf</li>
+<li>LectureSet1_supplementary.pdf</li>
+<li>LectureSet2.pdf</li>
+<li>LectureSet3.pdf</li>
+<li>LectureSet4.pdf</li>
+<li>LectureSet5.pdf</li>
+<li>LectureSet6.pdf</li>
+<li>LectureSet7.pdf</li>
+<li>LectureSet8.pdf</li>
+<li>LectureSet9.pdf</li>
+<li>Mermin-PhysToday1985.pdf</li>
+<li>PH2201_Tutorial 1_Sol.pdf</li>
+<li>Physics.18.24.pdf</li>
+<li>Picasso_Bull.pdf</li>
+<li>PS1.pdf</li>
+<li>PS3.pdf</li>
+<li>PS4.pdf</li>
+<li>PS5.pdf</li>
+<li>PS6.pdf</li>
+<li>Tut1.pdf</li>
+<li>Tut2_Q.pdf</li>
+<li>Tut3_Q.pdf</li>
+<li>Tut4_Q.pdf</li>
+</ul></li>
+<li>PH2202/ [0 dirs, 11 files]</li>
+<ul>
+<li>CT_4.pdf</li>
+<li>CT_5.pdf</li>
+<li>CT_6.pdf</li>
+<li>HW_1.pdf</li>
+<li>HW_2.pdf</li>
+<li>HW_3.pdf</li>
+<li>HW_4.pdf</li>
+<li>HW_5.pdf</li>
+<li>HW_7.pdf</li>
+<li>HW_9.pdf</li>
+<li>PH2202_Tutorial_divison.pdf</li>
+</ul></li>
+<li>PH2203/ [1 dirs, 16 files]</li>
+<ul>
+<li>Coherence A K Ghatak.pdf</li>
+<li>Coherence E Hecht.pdf</li>
+<li>Coherence of light.pdf</li>
+<li>Diffraction - Single double slit.pdf</li>
+<li>Diffraction-Grating.pdf</li>
+<li>End_Sem_exam _schedule_Modern_Physics.pdf</li>
+<li>End_Sem_Lab_Exam_Schedule_Modern_Physics_Section.pdf</li>
+<li>Malus law_new.pdf</li>
+<li>Michelson Interferometer.pdf</li>
+<li>Newtons ring experiment.pdf</li>
+<li>OPTICS-ADDITIONAL NOTES FOR EACH EXPT.pdf</li>
+<li>PH2103-Optics-End Sem Schedule.pdf</li>
+<li>Polarization of light.pdf</li>
+<li>Polarization of waves A K Ghatak.pdf</li>
+<li>Polarization of waves E Hecht.pdf</li>
+<li>Study of Newtons rings.pdf</li>
+<li>Modern Physics Lab Manuals/ [0 dirs, 12 files]</li>
+<ul>
+<li>2nd_Year_Lab_Modern_Physics_2025.pdf</li>
+<li>ElectronDiffraction.MOV</li>
+<li>Electron_diffraction.pdf</li>
+<li>FrankHertz.MOV</li>
+<li>Frank_Hertz_Experiment.pdf</li>
+<li>PhotoElectricEffect.MOV</li>
+<li>Photo_electric_Effect.pdf</li>
+<li>StefanBoltzman.MOV</li>
+<li>Stefan_Boltzman.pdf</li>
+<li>VelocityOfLight.MOV</li>
+<li>Velocity_of_Light.pdf</li>
+<li>Velocity_of_Light1.pdf</li>
+</ul></li>
+</ul></li>
+<li>PH2204/ [0 dirs, 19 files]</li>
+<ul>
+<li>cmplx_pactice_set_I.pdf</li>
+<li>CT-III.pdf</li>
+<li>CT-III_sol.pdf</li>
+<li>CT.pdf</li>
+<li>fourier-series.pdf</li>
+<li>ftransforms.pdf</li>
+<li>Groups.pdf</li>
+<li>LeviCivita.pdf</li>
+<li>midsem_2025.pdf</li>
+<li>midsem_2025_ans.pdf</li>
+<li>PH2204_2025_CT-II.pdf</li>
+<li>PH2204_2025_CT-II_sol.pdf</li>
+<li>PH2204_2025_CT-II_sol_A.pdf</li>
+<li>PH2204_2025_CT1.pdf</li>
+<li>PH2204_2025_endsem.pdf</li>
+<li>PH2204_2025_endsem_sol.pdf</li>
+<li>Practice_Problem_ClassTest-I.pdf</li>
+<li>Riley_ Hobson_ Bence_MathMethods_ Phys_Engnr_3Ed_2006.pdf</li>
+<li>Vecor_ID.pdf</li>
+</ul></li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li></li>
+<li>Total directories: 168</li>
+<li>Total files: 1198</li>
+</ul>
+    </div>
+    <script>
+        document.querySelectorAll("li > strong").forEach(folder => {
+            folder.addEventListener("click", () => {
+                const parent = folder.parentElement;
+                parent.classList.toggle("open");
+            });
+        });
+    </script>
+</body>
+</html>
